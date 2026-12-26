@@ -334,7 +334,7 @@ const PPF_CSS = `
 .ppf-info{order:2;scroll-margin-top:64px}
 .ppf-top{display:flex;gap:12px;align-items:flex-start}
 .ppf-portrait{width:120px;height:120px;flex:none;border-radius:12px;overflow:hidden;background:var(--ppf-inner);position:relative}
-.ppf-portrait img{width:120px;height:120px;object-fit:cover;filter:grayscale(1)}
+.ppf-portrait img{width:120px;height:120px;object-fit:cover}
 .ppf-meta{flex:1;display:flex;justify-content:space-between;align-items:flex-start;font-size:12px;min-width:0}
 .ppf-langs{display:flex;gap:7px}
 .ppf-lang{color:var(--ppf-soft);transition:color .2s}
