@@ -1,5 +1,5 @@
 import PocketPortfolio from "@/components/ui/pocket-portfolio"
-import monogram from "@/assets/monogram.svg"
+import portrait from "@/assets/portrait.jpg"
 import { projects } from "@/projects"
 
 export default function App() {
@@ -10,8 +10,8 @@ export default function App() {
       email="marjanmaulataufik@gmail.com"
       location="Indonesia (UTC+7)"
       timeZone="Asia/Jakarta"
-      portrait={monogram}
-      portraitAlt="Marjan Maulataufik, monogram"
+      portrait={portrait}
+      portraitAlt="Marjan Maulataufik"
       accent="#ffb43f"
       accentForeground="#141414"
       theme="light"
